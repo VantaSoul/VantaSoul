@@ -1,16 +1,27 @@
-## Hi there 👋
+# Olá, eu sou a Rayssa 👋 
 
-<!--
-**VantaSoul/VantaSoul** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de **Análise e Desenvolvimento de Sistemas** na UMC, com formatura prevista para 12/2027.
 
-Here are some ideas to get you started:
+Gosto de entender como as coisas funcionam por baixo do capô, simplificar a solução e testar na prática. Erros, ajustes e commits fazem parte do processo, e este perfil registra essa evolução.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+> *"Às vezes você precisa correr antes de saber andar."* — Tony Stark
+
+## 🛠️ Stack em foco
+
+- **Front-end:** HTML, CSS, JavaScript, React
+- **Back-end e dados:** Python, Django/DRF, SQLite
+- **Ferramentas:** Git, GitHub, Markdown
+- **Noções iniciais:** SQL, Power BI, UiPath
+
+## 🚀 Projetos
+
+| Projeto | Status / foco |
+|---|---|
+| **AgendaPro** | Em desenvolvimento |
+| **S.I.M. TECH** | Modelagem e validação em andamento (nome/domínio sujeitos a alteração) |
+| [markdown-pratice](https://github.com/VantaSoul/markdown-pratice) | Prática de Markdown |
+| [my-git-journey](https://github.com/VantaSoul/my-git-journey) | Aprendizado de Git e GitHub |
+
+## 📫 Contato
+
+[LinkedIn](https://www.linkedin.com/in/rayssa-helena-santos-68137621b)
